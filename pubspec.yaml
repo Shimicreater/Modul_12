@@ -1,0 +1,26 @@
+name: pengujian
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"     # Dart 3.x
+  flutter: ">=3.16.0"       # Flutter dengan AGP & namespace support
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.2.1
+  geolocator: ^12.0.0
+  geocoding: ^2.2.0
+  http: ^1.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/          # ✅ tambahkan trailing slash (direktori)
